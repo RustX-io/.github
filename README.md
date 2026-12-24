@@ -1,2 +1,3 @@
 # .github
-Secure, fast, and Rust-powered blockchain monitoring. User-friendly, real-time insights &amp; alerts ‼️ Track uptime, rank &amp; performance.
+
+Public organization profile of [RustX.io](https://github.com/RustX-io). The text shown on the organization page is in [profile/README.md](profile/README.md).
