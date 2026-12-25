@@ -5,4 +5,4 @@ Advancing secure, intelligent, and trustworthy technologies.
 
 Cybersecurity · Applied Cryptography · Artificial Intelligence · Distributed Systems
 
-[rustx.io](https://rustx.io) · [X](https://x.com/rustx_io)
+[rustx.io](https://rustx.io) · [LinkedIn](https://www.linkedin.com/company/rustx-io/) · [X](https://x.com/rustx_io)
